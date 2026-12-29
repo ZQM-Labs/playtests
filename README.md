@@ -28,6 +28,25 @@ The protocol and anonymized results archive for version-specific ZQM Labs game t
 
 ## Quickstart
 
+### Installation
+
+Clone the repository — there is no build step. The only dependencies
+are for building the documentation site:
+
+```bash
+git clone https://github.com/ZQM-Labs/playtests.git
+cd playtests
+pip install -r requirements.txt
+```
+
+
+### Usage
+
+Pick a quest to test, run a session with real players following the
+protocol in this repo, and record what happened with the results
+template. What stumped people matters more than whether they finished —
+see [Test for communities, not just completion](#test-for-communities-not-just-completion).
+
 ## Contents
 
 | Path | What it is |
@@ -83,8 +102,6 @@ Do not claim a language, region, accessibility accommodation, or device
 configuration is supported based on a single successful run. Record the tested
 scope and limitations.
 
-
-
 ## Versioned release evidence
 
 Every release-relevant report should identify the exact player commit/release, quest-pack release/tag, device/browser, operating system, and test date. If any version is unknown, mark it **unknown** rather than guessing.
@@ -109,7 +126,6 @@ Use this repository to establish release evidence, not to infer release status f
 - [quest-packs](https://github.com/ZQM-Labs/quest-packs) — ready-to-play quest packs
 - [organizer-toolkit](https://github.com/ZQM-Labs/organizer-toolkit) — setup checklists, print specs, FAQ
 - [zqmlabs-site](https://github.com/ZQM-Labs/zqmlabs-site) — the public website
-
 
 ## Validation
 
@@ -144,24 +160,6 @@ Maintained independently by ZQM Labs as the versioned playtest protocol/results 
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
-## Installation
-
-Clone the repository — there is no build step. The only dependencies
-are for building the documentation site:
-
-```bash
-git clone https://github.com/ZQM-Labs/playtests.git
-cd playtests
-pip install -r requirements.txt
-```
-
-## Usage
-
-Pick a quest to test, run a session with real players following the
-protocol in this repo, and record what happened with the results
-template. What stumped people matters more than whether they finished —
-see [Test for communities, not just completion](#test-for-communities-not-just-completion).
 
 <!-- ZQM-FOOTER-START -->
 <!-- markdownlint-disable MD033 -->
