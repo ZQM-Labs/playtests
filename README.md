@@ -12,7 +12,7 @@
 <!-- markdownlint-enable MD033 -->
 <!-- ZQM-END -->
 
-The **ZQM Labs game playtesting protocol and results archive** documents how location-based scavenger hunts are evaluated before release. It provides repeatable test procedures and anonymized session reports covering play flow, puzzles, device behavior, event operations, and observed failures. Use the records as version-specific evidence, not as a guarantee that every venue, device, language, or future release has been tested.
+The **ZQM Labs game playtesting protocol and results archive** documents how location-based scavenger hunts are evaluated before release. It provides repeatable test procedures and session reports with direct identifiers removed or generalized, covering play flow, puzzles, device behavior, event operations, and observed failures. Context and quotations can still be identifying in combination; review consent and residual disclosure risk before publication. Use the records as version-specific evidence, not as a guarantee that every venue, device, language, or future release has been tested.
 
 ## Repository role and status
 
@@ -27,7 +27,7 @@ The **ZQM Labs game playtesting protocol and results archive** documents how loc
 | Path | What it is |
 |---|---|
 | [`protocols/playtest-protocol.md`](protocols/playtest-protocol.md) | The standard playtest: roles, run-of-show, timing sheet, what to observe. |
-| [`results/`](results/) | Anonymized playtest reports, one file per session. |
+| [`results/`](results/) | Session reports with direct identifiers removed or generalized; assess residual disclosure risk before sharing. |
 | [`protocols/daily-geo-mystery.md`](protocols/daily-geo-mystery.md) | Separate acceptance protocol for the experimental single-clue browser game; not the Wisp route test. |
 | [`results/_daily-geo-mystery-template.md`](results/_daily-geo-mystery-template.md) | Blank test evidence form; **no executed session is implied**. |
 
@@ -104,7 +104,7 @@ For each failure, include minimal reproduction steps, expected versus actual beh
 
 ## Wisp's Lost Lanterns status decision
 
-Use this repository to establish release evidence, not to infer release status from a planned date, demo URL, passing CI, or a catalog label. Before describing Wisp's Lost Lanterns as field-approved, link the dated report(s) for the exact player and pack versions and confirm that route/QR/GPS behavior, offline recovery, content/language scope, venue permissions, safety, and accessible alternatives were actually tested. Checkout/payment/confirmation/fulfillment must have its own end-to-end evidence and is not covered by a playtest alone. Until the records are located and reviewed, release and field-readiness status remain **unverified**.
+Use this repository to establish release evidence, not to infer release status from a planned date, demo URL, passing CI, or a catalog label. Before describing Wisp's Lost Lanterns as field-approved, link the dated report(s) for the exact player and pack versions and confirm that route/QR/GPS behavior, offline recovery, content/language scope, venue permissions, safety, and accessible alternatives were actually tested. Checkout/payment/confirmation/fulfillment must have its own end-to-end evidence and is not covered by a playtest alone. The currently filed public report is for the separate *Wisp's Warm-Up (Sample Edition)* and records **Pass with fixes**; its follow-up says the fixes have not yet been retested. It is not evidence that Wisp's Lost Lanterns has passed field testing. Until exact-version records are located and reviewed, Lost Lanterns release and field-readiness status remain **unverified**.
 
 ## Related repos
 
